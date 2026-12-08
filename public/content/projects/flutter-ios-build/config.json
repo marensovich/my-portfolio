@@ -1,0 +1,19 @@
+{
+  "title": "flutter-ios-build",
+  "slug": "flutter-ios-build",
+  "year": 2026,
+  "category": "Tools",
+  "tags": [
+    "dart",
+    "flutter",
+    "ios",
+    "cli",
+    "xcross",
+    "windows"
+  ],
+  "description": "A command-line tool that builds, signs and installs Flutter iOS apps straight from Windows, without a Mac.\n\nIt wraps xcross, which does the actual cross-compilation but is hard to use directly: lots of flags, noisy output and raw compiler errors. flutter-ios-build turns a build into picking a menu item and turns each failure into a plain hint: what is missing, where to get it and which command fixes it.\n\nFeatures:\n— Numbered menu: unsigned or signed .ipa, build and install on an iPhone, reinstall the last build, App Store build, TestFlight upload, environment check\n— Flag mode for CI with the same actions and defined exit codes\n— A pinned progress line with stage, step, elapsed time and spinner, while xcross output scrolls above it unchanged\n— Environment check before every task: xcross version, Windows developer mode, flutter doctor, Apple sign-in, connected devices\n— 22 known failure scenarios mapped to hints: missing certificate, build number already uploaded, app not created in App Store Connect and more\n— Tidy artifacts in dist/<version>/ios/: .ipa, .app for reinstalls and the full build log\n\nEngineering:\n— Dart 3, no Flutter dependencies, small focused modules\n— All external dependencies (OS, processes, devices) injected, so the whole pipeline is tested with fakes\n— Processes started without cmd.exe, so arguments with &, ^ and %VAR% reach xcross intact\n— Never asks for or stores passwords and keys; sign-in is handled by xcross\n— 98 automated tests written test-first, clean dart analyze\n\nPublished on pub.dev (dart pub global activate flutter_ios_build) with a ready .exe in GitHub Releases. MIT licensed.\n",
+  "githubLink": "https://github.com/marensovich/flutter-ios-build",
+  "externalLink": "https://pub.dev/packages/flutter_ios_build",
+  "published": true,
+  "order": 4
+}
